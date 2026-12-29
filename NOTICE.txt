@@ -1,0 +1,24 @@
+Geekboard Japanese Input Engine & Dictionary Third-Party Notices
+================================================================
+
+1. Google Mozc (Core Engine & OSS Base Dictionary)
+   Source: https://github.com/google/mozc
+   Copyright (c) 2010-2026 Google Inc.
+   License: BSD 3-Clause License
+
+2. SudachiDict (via mozcdic-ut-sudachidict)
+   Source: https://github.com/WorksApplications/SudachiDict
+           https://github.com/utuhiro78/mozcdic-ut-sudachidict
+   Copyright (c) Works Applications Co., Ltd.
+   License: Apache License, Version 2.0
+
+3. mecab-ipadic-NEologd (via mozcdic-ut-neologd)
+   Source: https://github.com/neologd/mecab-ipadic-neologd
+           https://github.com/utuhiro78/mozcdic-ut-neologd
+   Copyright (c) 2015-2019 Toshinori Sato (@overlast)
+   License: Apache License, Version 2.0
+   Includes acknowledgments from mecab-ipadic-NEologd COPYING:
+   - Hatena Co., Ltd. (Hatena Keyword data, http://hatenacorp.jp/information/outline)
+   - Japan Post Co., Ltd. (Postal code data)
+   - Japanese station names list (http://www5a.biglobe.ne.jp/~harako/data/station.htm)
+   - Taku Kudo personal name entries (http://chasen.org/~taku/software/misc/personal_name.zip)
